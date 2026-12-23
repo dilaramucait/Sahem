@@ -408,16 +408,28 @@ import handle43 from "./images/paronSofa/handle.jpeg";
 import img44 from "./images/silvaLoca/img44.jpeg";
 import back44 from "./images/silvaLoca/back.jpeg";
 import front44 from "./images/silvaLoca/front.jpeg";
+import rightBack44 from "./images/silvaLoca/rightBack.jpeg";
+import seat44 from "./images/silvaLoca/seat.jpeg";
+import handle44 from "./images/silvaLoca/handle.jpeg";
 
 
 //// Silva Bergere ////
-import img45 from "./images/silvaBergere/img45.png";
-//no images, keeping img45 as a placeholder
+import img45 from "./images/silvaBergere/img45.jpeg";
+import back45 from "./images/silvaBergere/back.jpeg";
+import front45 from "./images/silvaBergere/front.jpeg";
+import rightBack45 from "./images/silvaBergere/rightBack.jpeg";
+import seat45 from "./images/silvaBergere/seat.jpeg";
+import handle45 from "./images/silvaBergere/handle.jpeg";
 
 
 //// Silva Sofa ////
-import img46 from "./images/silvaSofa/img46.png";
-//no images, keeping img46 as a placeholder
+import img46 from "./images/silvaSofa/img46.jpeg";
+import back46 from "./images/silvaSofa/back.jpeg";
+import front46 from "./images/silvaSofa/front.jpeg";
+import rightBack46 from "./images/silvaSofa/rightBack.jpeg";
+import seat46 from "./images/silvaSofa/seat.jpeg";
+import handle46 from "./images/silvaSofa/handle.jpeg";
+
 
 
 //// Star Sofa ////
@@ -449,27 +461,47 @@ import handle49 from "./images/tokyoBench/handle.jpeg";
 
 
 //// Milano Bench ////
-import img50 from "./images/milanoBench/img50.png";
-//no images, keeping img50 as a placeholder
-
+import img50 from "./images/milanoBench/img50.jpeg";
+import back50 from "./images/milanoBench/back.jpeg";
+import front50 from "./images/milanoBench/front.jpeg";
+import rightBack50 from "./images/milanoBench/rightBack.jpeg";
+import seat50 from "./images/milanoBench/seat.jpeg";
+import handle50 from "./images/milanoBench/handle.jpeg";
 
 //// Napoli Bench ////
-import img51 from "./images/napoliBench/img51.png";
-//no images, keeping img51 as a placeholder
+import img51 from "./images/napoliBench/img51.jpeg";
+import back51 from "./images/napoliBench/back.jpeg";
+import front51 from "./images/napoliBench/front.jpeg";
+import rightBack51 from "./images/napoliBench/rightBack.jpeg";
+import seat51 from "./images/napoliBench/seat.jpeg";
+import handle51 from "./images/napoliBench/handle.jpeg";
 
 
 //// Atlanta Bench ////
-import img52 from "./images/atlantaBench/img52.png";
-//no images, keeping img52 as a placeholder
+import img52 from "./images/atlantaBench/img52.jpeg";
+import back52 from "./images/atlantaBench/back.jpeg";
+import front52 from "./images/atlantaBench/front.jpeg";
+import rightBack52 from "./images/atlantaBench/rightBack.jpeg";
+//import seat52 from "./images/atlantaBench/seat.jpeg";
+import handle52 from "./images/atlantaBench/handle.jpeg";
+
 
 
 //// Prag Bench ////
-import img53 from "./images/pragBench/img53.png";
-//no images, keeping img53 as a placeholder
+import img53 from "./images/pragBench/img53.jpeg";
+import back53 from "./images/pragBench/back.jpeg";
+import front53 from "./images/pragBench/front.jpeg";
+import rightBack53 from "./images/pragBench/rightBack.jpeg";
+import seat53 from "./images/pragBench/seat.jpeg";
+import handle53 from "./images/pragBench/handle.jpeg";
 
 //// Venedik Bench ////
-import img54 from "./images/venedikBench/img54.png";
-//no images, keeping img54 as a placeholder
+import img54 from "./images/venedikBench/img54.jpeg";
+import back54 from "./images/venedikBench/back.jpeg";
+import front54 from "./images/venedikBench/front.jpeg";
+import rightBack54 from "./images/venedikBench/rightBack.jpeg";
+import seat54 from "./images/venedikBench/seat.jpeg"; 
+import handle54 from "./images/venedikBench/handle.jpeg";
 
 
 
@@ -1502,6 +1534,8 @@ const PRODUCTS = [
       mainImage:[img44],
       frontImage:[front44],
       topImage:[back44],
+      seatImage:[seat44],
+      handleImage:[handle44]
     },
     frame: "oak",
     color: null,
@@ -1521,9 +1555,11 @@ const PRODUCTS = [
     lead: "6–8 weeks",
     images: {
       mainImage:[img45],
-      frontImage:[img45],
-      sideImage:[img45],
-      topImage:[img45],
+      frontImage:[front45],
+      sideImage:[rightBack45],
+      topImage:[back45],
+      seatImage:[seat45],
+      handleImage:[handle45]
     },
     frame: "oak",
     color: null,
@@ -1543,9 +1579,11 @@ const PRODUCTS = [
     lead: "6–10 weeks",
     images: {
       mainImage:[img46],
-      frontImage:[img46],
-      sideImage:[img46],
-      topImage:[img46],
+      frontImage:[front46],
+      sideImage:[rightBack46],
+      topImage:[back46],
+      seatImage:[seat46],
+      handleImage:[handle46]
     },
     frame: "oak",
     color: null,
@@ -1639,9 +1677,11 @@ const PRODUCTS = [
     lead: "4–6 weeks",
     images: {
       mainImage:[img50],
-      frontImage:[img50],
-      sideImage:[img50],
-      topImage:[img50],
+      frontImage:[front50],
+      sideImage:[rightBack50],
+      topImage:[back50],
+      seatImage:[seat50],
+      handleImage:[handle50]
     },
     frame: "oak",
     color: null,
@@ -1661,9 +1701,11 @@ const PRODUCTS = [
     lead: "4–6 weeks",
     images: {
       mainImage:[img51],
-      frontImage:[img51],
-      sideImage:[img51],
-      topImage:[img51],
+      frontImage:[front51],
+      sideImage:[rightBack51],
+      topImage:[back51],
+      seatImage:[seat51],
+      handleImage:[handle51]
     },
     frame: "oak",
     color: null,
@@ -1683,9 +1725,11 @@ const PRODUCTS = [
     lead: "4–6 weeks",
     images: {
       mainImage:[img52],
-      frontImage:[img52],
-      sideImage:[img52],
-      topImage:[img52],
+      frontImage:[front52],
+      sideImage:[rightBack52],
+      topImage:[back52],
+      //seatImage:[seat52],
+      handleImage:[handle52]
     },
     frame: "oak",
     color: null,
@@ -1705,9 +1749,11 @@ const PRODUCTS = [
     lead: "4–6 weeks",
     images: {
       mainImage:[img53],
-      frontImage:[img53],
-      sideImage:[img53],
-      topImage:[img53],
+      frontImage:[front53],
+      sideImage:[rightBack53],
+      topImage:[back53],
+      seatImage:[seat53],
+      handleImage:[handle53]
     },
     frame: "oak",
     color: null,
@@ -1727,9 +1773,11 @@ const PRODUCTS = [
     lead: "4–6 weeks",
     images: {
       mainImage:[img54],
-      frontImage:[img54],
-      sideImage:[img54],
-      topImage:[img54],
+      frontImage:[front54],
+      sideImage:[rightBack54],
+      topImage:[back54],
+      seatImage:[seat54],
+      handleImage:[handle54]
     },
     frame: "oak",
     color: null,
