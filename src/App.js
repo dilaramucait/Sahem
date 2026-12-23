@@ -55,8 +55,12 @@ const HOME_IMAGES = { materials: image3, contact: image5 };
 /* Products shown in the "From the catalogue" row on the home page, by id (up to 4). */
 const FEATURED_IDS = [1, 4, 8, 31];
 
-/* Photos in the "Follow us" strip on the home page. Swap in your own Instagram photos. */
-const SOCIAL_PHOTOS = [image1, image2, image3, image4, image5];
+/* The two large photos in the "Follow us" section: one opens Instagram, the other Facebook.
+   Swap the photo for any image imported at the top of this file. */
+const SOCIAL_TILES = [
+  { name: "Instagram", handle: "@sahemhromos", url: "https://www.instagram.com/sahemhromos/", photo: image2 },
+  { name: "Facebook", handle: "Sahem Hromos", url: "https://www.facebook.com/sahemhromos/", photo: image4 },
+];
 
 /* Product shown on each category card on the home page, by product id. Leave empty to use the
    first product of each category that has a photo. Example: { Chairs: 3, Sofas: 14, Benches: 40 } */
@@ -352,18 +356,18 @@ button { font-family: inherit; }
 .sh-scrim { position: fixed; inset: var(--nav-h) 0 0 0; background: rgba(44, 44, 44, 0.2); animation: sh-fade 0.3s ease both; }
 
 /* Footer */
-.sh-footer { background: var(--bg); border-top: 1px solid var(--line); color: var(--ink); padding: 88px var(--gutter) 32px; }
+.sh-footer { background: var(--dark); border-top: 0; color: #F4EEE3; padding: 88px var(--gutter) 32px; }
 .sh-footer-main { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1.2fr; gap: 48px; padding-bottom: 72px; }
 .sh-footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
-.sh-footer-brand { background: none; border: 0; padding: 0; cursor: pointer; font-family: var(--serif); font-weight: 500; font-size: 24px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); }
-.sh-footer-text { margin: 12px 0 8px; max-width: 30ch; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.sh-footer-brand { background: none; border: 0; padding: 0; cursor: pointer; font-family: var(--serif); font-weight: 500; font-size: 24px; letter-spacing: 0.06em; text-transform: uppercase; color: #F4EEE3; }
+.sh-footer-text { margin: 12px 0 8px; max-width: 30ch; font-size: 13px; line-height: 1.7; color: rgba(244, 238, 227, 0.7); }
 .sh-footer-social { display: flex; gap: 18px; }
-.sh-footer-social a { color: var(--ink); line-height: 0; transition: color 0.2s ease; }
-.sh-footer-social a:hover { color: var(--accent-text); }
-.sh-footer-head { margin: 0 0 10px; font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink); }
-.sh-footer-link { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font-family: var(--sans); font-size: 14px; line-height: 1.7; color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
-.sh-footer-link:hover { color: var(--ink); }
-.sh-footer-base { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 24px; font-size: 12px; letter-spacing: 0.02em; color: var(--muted); }
+.sh-footer-social a { color: #F4EEE3; line-height: 0; transition: color 0.2s ease; }
+.sh-footer-social a:hover { color: #CDB994; }
+.sh-footer-head { margin: 0 0 10px; font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #CDB994; }
+.sh-footer-link { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font-family: var(--sans); font-size: 14px; line-height: 1.7; color: rgba(244, 238, 227, 0.72); text-decoration: none; transition: color 0.2s ease; }
+.sh-footer-link:hover { color: #F4EEE3; }
+.sh-footer-base { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; border-top: 1px solid rgba(244, 238, 227, 0.16); padding-top: 24px; font-size: 12px; letter-spacing: 0.02em; color: rgba(244, 238, 227, 0.6); }
 
 /* Shared type */
 .sh-eyebrow { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 18px; }
@@ -501,8 +505,13 @@ button { font-family: inherit; }
 
 /* Home: social strip */
 .sh-social-links { display: flex; gap: 28px; }
-.sh-social-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
-.sh-social-tile { position: relative; display: block; aspect-ratio: 1 / 1; border-radius: var(--radius); overflow: hidden; background: var(--bg-soft); }
+.sh-social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.sh-social-tile { position: relative; isolation: isolate; display: block; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--dark); color: #F7F2E8; text-decoration: none; }
+.sh-social-tile::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgba(34, 27, 20, 0.72) 0%, rgba(34, 27, 20, 0) 50%); pointer-events: none; }
+.sh-social-label { position: absolute; left: 32px; right: 32px; bottom: 28px; z-index: 2; display: flex; align-items: center; gap: 16px; }
+.sh-social-icon { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(247, 242, 232, 0.6); border-radius: 50%; flex-shrink: 0; }
+.sh-social-name { display: block; font-family: var(--serif); font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; }
+.sh-social-handle { display: block; margin-top: 2px; font-size: 13px; letter-spacing: 0.04em; color: rgba(247, 242, 232, 0.8); }
 .sh-social-tile img, .sh-social-tile .sh-img-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
 a.sh-social-tile:hover img { transform: scale(1.04); }
 
@@ -736,17 +745,19 @@ button.sh-mt-tile { cursor: pointer; }
 .sh-mt-copy .sh-home-title { max-width: 9em; margin-bottom: 32px; }
 .sh-mt-aside { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: clamp(22px, 2vw, 28px); line-height: 1.2; margin: 0 0 14px; color: var(--accent-text); }
 .sh-mt-copy .sh-mt-text { max-width: 46ch; font-size: 15px; line-height: 1.8; color: #4A443D; }
-.sh-mt-woods .sh-mt-tiles { grid-template-columns: repeat(3, 1fr); gap: 48px 32px; }
+.sh-mt-woods .sh-mt-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 48px 32px; }
+.sh-mt-woods .sh-mt-tiles > li { flex: 0 0 calc((100% - 64px) / 3); }
 .sh-mt-woods .sh-mt-tile { max-width: 210px; }
 .sh-mt-woods .sh-mt-tile-name { margin-top: 18px; font-size: 22px; }
 .sh-mt-woods .sh-mt-tile-note { margin-top: 6px; font-size: 13px; color: #5E574E; }
 
 /* Fabrics: a curated collection — big photo, numbered list, large square swatches */
 .sh-mt-fabrics { background: var(--bg); }
-.sh-mt-fabrics-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 64px 96px; align-items: center; }
-.sh-mt-fabrics-media { position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius); background: var(--tile); }
+.sh-mt-fabrics-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); grid-template-areas: "media head" "media list"; gap: 0 96px; }
+.sh-mt-fabrics-head { grid-area: head; align-self: end; }
+.sh-mt-fabrics-media { grid-area: media; position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius); background: var(--tile); }
 .sh-mt-fabrics-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.sh-mt-collection { margin-top: 48px; }
+.sh-mt-collection { grid-area: list; align-self: start; margin-top: 48px; }
 .sh-mt-collection ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; border-top: 1px solid var(--line); }
 .sh-mt-collection li { display: grid; grid-template-columns: 32px 1fr; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .sh-mt-collection-num { font-size: 11px; letter-spacing: 0.12em; color: var(--accent-text); font-variant-numeric: tabular-nums; }
@@ -775,8 +786,12 @@ button.sh-mt-tile { cursor: pointer; }
 @media (max-width: 900px) {
   :root { --section-y: 80px; }
   .sh-mt-intro { grid-template-columns: 1fr; padding: var(--section-y) var(--page-x) 48px; }
-  .sh-mt-woods-grid, .sh-mt-fabrics-grid { grid-template-columns: 1fr; gap: 48px; }
-  .sh-mt-woods .sh-mt-tiles { grid-template-columns: repeat(3, 1fr); gap: 36px 20px; }
+  .sh-mt-woods-grid { grid-template-columns: 1fr; gap: 48px; }
+  .sh-mt-fabrics-grid { grid-template-columns: 1fr; grid-template-areas: "head" "media" "list"; gap: 0; }
+  .sh-mt-fabrics-media { margin-top: 40px; }
+  .sh-mt-collection { margin-top: 40px; }
+  .sh-mt-woods .sh-mt-tiles { gap: 36px 20px; }
+  .sh-mt-woods .sh-mt-tiles > li { flex-basis: calc((100% - 40px) / 3); }
   .sh-mt-fabrics-media { aspect-ratio: 4 / 3; }
   .sh-mt-squares { grid-template-columns: repeat(2, 1fr); margin-top: 56px; }
   .sh-how { grid-template-columns: 1fr; padding: 96px var(--page-x); }
@@ -797,17 +812,24 @@ button.sh-mt-tile { cursor: pointer; }
 @media (max-width: 640px) {
   :root { --section-y: 64px; }
   .sh-mt-tiles, .sh-mt-group .sh-mt-tiles, .sh-mt-woods .sh-mt-tiles { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
-  .sh-mt-collection ol { grid-template-columns: 1fr; }
+  .sh-mt-collection ol { column-gap: 16px; }
+  .sh-mt-collection li { grid-template-columns: 26px 1fr; padding: 12px 0; }
+  .sh-mt-collection-name { font-size: 18px; }
   .sh-how-item { grid-template-columns: 40px 1fr; }
   .sh-mt-cta { padding: 96px var(--page-x); }
   .sh-banner { min-height: 380px; }
-  .sh-hero-eyebrow { color: var(--accent-text); margin-bottom: 16px; }
   .sh-hero-count { display: none; }
   .sh-mt-band { padding: 0 var(--page-x); }
   .sh-mt-band + .sh-mt-cta { margin-top: 56px; }
   .sh-mt-band-media { height: 260px; }
   .sh-mt-band-grid { grid-template-columns: repeat(4, 1fr); }
   .sh-mt-tile-name { font-size: 19px; }
+  /* Phone woods: three small circles per row (3 + 2, centred) */
+  .sh-mt-woods .sh-mt-tiles { gap: 28px 14px; }
+  .sh-mt-woods .sh-mt-tiles > li { flex-basis: calc((100% - 28px) / 3); }
+  .sh-mt-woods .sh-mt-tile-name { margin-top: 12px; font-size: 17px; }
+  .sh-mt-woods .sh-mt-tile-note { font-size: 11px; }
+  .sh-mt-fabrics.sh-home { padding-top: 56px; }
 }
 
 @keyframes sh-fade { from { opacity: 0; } to { opacity: 1; } }
@@ -823,8 +845,8 @@ button.sh-mt-tile { cursor: pointer; }
   .sh-banners { grid-template-columns: 1fr; }
   .sh-banner { min-height: 420px; }
   .sh-picks { margin-top: 64px; }
-  .sh-social-grid { grid-template-columns: repeat(3, 1fr); }
-  .sh-social-tile:nth-child(n+4) { display: none; }
+  .sh-social-grid { grid-template-columns: 1fr; gap: 16px; }
+  .sh-social-label { left: 20px; right: 20px; bottom: 20px; }
   .sh-home-aside { border-left: 0; border-top: 1px solid rgba(44, 44, 44, 0.18); padding: 28px 0 0; }
   .sh-details, .sh-philosophy { grid-template-columns: 1fr; min-height: 0; }
   .sh-philosophy-media { order: 0; }
@@ -855,16 +877,17 @@ button.sh-mt-tile { cursor: pointer; }
 
 @media (max-width: 640px) {
   :root { --page-x: 20px; }
-  .sh-hero { display: block; min-height: 0; background: var(--bg); color: var(--ink); padding: 8px var(--page-x) 0; }
-  .sh-hero-media { position: relative; inset: auto; aspect-ratio: 5 / 6; border-radius: var(--radius); overflow: hidden; }
-  .sh-hero-media::after { display: none; }
-  .sh-hero-inner { padding: 0; }
-  .sh-hero-copy { padding: 28px 0 20px; }
-  .sh-hero-title { font-size: clamp(40px, 11.5vw, 56px); }
-  .sh-hero-foot { align-items: flex-start; padding-bottom: 32px; color: var(--accent-text); }
-  .sh-hero-tag::before { display: none; }
-  .sh-hero-lead { color: var(--muted); }
-  .sh-btn.sh-hero-btn { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  /* Phone hero: the photo fills the screen and the text sits on top of it, at the bottom */
+  .sh-hero { min-height: calc(100svh - var(--nav-h)); }
+  .sh-hero-media::after { background: linear-gradient(0deg, rgba(34, 27, 20, 0.88) 0%, rgba(34, 27, 20, 0.55) 45%, rgba(34, 27, 20, 0.15) 100%); }
+  .sh-hero-copy { align-items: flex-end; padding: 96px 0 28px; }
+  .sh-hero-eyebrow { margin-bottom: 16px; font-size: 10px; letter-spacing: 0.2em; line-height: 1.7; }
+  .sh-hero-title { font-size: clamp(40px, 11vw, 52px); }
+  .sh-hero-lead { font-size: 15px; }
+  .sh-btn.sh-hero-btn { margin-top: 28px; }
+  .sh-hero-foot { padding-bottom: 28px; font-size: 10px; }
+  .sh-hero-tag { display: none; }
+  .sh-hero-scroll { margin-left: auto; }
   .sh-circles { gap: 24px 20px; }
   .sh-circle { width: calc(50% - 10px); max-width: 220px; }
   .sh-banner-body { padding: 28px 24px; }
@@ -1693,7 +1716,6 @@ function HomePage({ onNavigate, onOpen, onSection }) {
     const chosen = FEATURED_IDS.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
     return (chosen.length ? chosen : PRODUCTS).slice(0, 4);
   }, []);
-  const socialUrl = INSTAGRAM_URL || FACEBOOK_URL;
 
   return (
     <>
@@ -1765,18 +1787,19 @@ function HomePage({ onNavigate, onOpen, onSection }) {
             <p className="sh-home-eyebrow">{t("Follow us")}</p>
             <h2 className="sh-home-title" id="home-social-title">{t("Real spaces, real pieces.")}</h2>
           </div>
-          <div className="sh-social-links">
-            {INSTAGRAM_URL && <a className="sh-link-arrow" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram →</a>}
-            {FACEBOOK_URL && <a className="sh-link-arrow" href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Facebook →</a>}
-          </div>
         </div>
         <div className="sh-social-grid">
-          {SOCIAL_PHOTOS.map((src, i) => socialUrl ? (
-            <a key={i} className="sh-social-tile" href={socialUrl} target="_blank" rel="noopener noreferrer" aria-label={t("Open our social media")}>
-              <SmartImage src={src} alt="" />
+          {SOCIAL_TILES.filter(s => s.url).map(s => (
+            <a key={s.name} className="sh-social-tile" href={s.url} target="_blank" rel="noopener noreferrer">
+              <SmartImage src={s.photo} alt="" />
+              <span className="sh-social-label">
+                <span className="sh-social-icon" aria-hidden="true">{s.name === "Instagram" ? <IconInstagram /> : <IconFacebook />}</span>
+                <span>
+                  <span className="sh-social-name">{s.name} <span aria-hidden="true">→</span></span>
+                  <span className="sh-social-handle">{s.handle}</span>
+                </span>
+              </span>
             </a>
-          ) : (
-            <div key={i} className="sh-social-tile"><SmartImage src={src} alt="" /></div>
           ))}
         </div>
       </section>
@@ -2044,13 +2067,12 @@ function MaterialsPage({ onNavigate, onOpen }) {
               aria-labelledby={`materials-${g.id}-title`}
             >
               <div className="sh-mt-fabrics-grid">
+                <div className="sh-mt-fabrics-head">{head}</div>
                 {g.photo && (
                   <figure className="sh-mt-fabrics-media">
                     <img src={g.photo} alt={t(g.photoAlt || g.label)} loading="lazy" decoding="async" />
                   </figure>
                 )}
-                <div>
-                  {head}
                   <div className="sh-mt-collection">
                     <p className="sh-label">{t("A few of our collections")}</p>
                     <ol>
@@ -2064,7 +2086,6 @@ function MaterialsPage({ onNavigate, onOpen }) {
                     </ol>
                     {g.footnote && <p className="sh-mt-foot">{t(g.footnote)}</p>}
                   </div>
-                </div>
               </div>
 
               {showSwatches && (
