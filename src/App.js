@@ -753,9 +753,9 @@ button.sh-mt-tile { cursor: pointer; }
 
 /* Fabrics: a curated collection — big photo, numbered list, large square swatches */
 .sh-mt-fabrics { background: var(--bg); }
-.sh-mt-fabrics-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); grid-template-areas: "media head" "media list"; gap: 0 96px; }
-.sh-mt-fabrics-head { grid-area: head; align-self: end; }
-.sh-mt-fabrics-media { grid-area: media; position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius); background: var(--tile); }
+.sh-mt-fabrics-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); grid-template-areas: "media head"; gap: 0 96px; align-items: center; }
+.sh-mt-fabrics-head { grid-area: head; }
+.sh-mt-fabrics-media { grid-area: media; position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius); background: var(--tile); }
 .sh-mt-fabrics-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .sh-mt-collection { grid-area: list; align-self: start; margin-top: 48px; }
 .sh-mt-collection ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; border-top: 1px solid var(--line); }
@@ -787,7 +787,7 @@ button.sh-mt-tile { cursor: pointer; }
   :root { --section-y: 80px; }
   .sh-mt-intro { grid-template-columns: 1fr; padding: var(--section-y) var(--page-x) 48px; }
   .sh-mt-woods-grid { grid-template-columns: 1fr; gap: 48px; }
-  .sh-mt-fabrics-grid { grid-template-columns: 1fr; grid-template-areas: "head" "media" "list"; gap: 0; }
+  .sh-mt-fabrics-grid { grid-template-columns: 1fr; grid-template-areas: "head" "media"; gap: 0; }
   .sh-mt-fabrics-media { margin-top: 40px; }
   .sh-mt-collection { margin-top: 40px; }
   .sh-mt-woods .sh-mt-tiles { gap: 36px 20px; }
@@ -2073,19 +2073,6 @@ function MaterialsPage({ onNavigate, onOpen }) {
                     <img src={g.photo} alt={t(g.photoAlt || g.label)} loading="lazy" decoding="async" />
                   </figure>
                 )}
-                  <div className="sh-mt-collection">
-                    <p className="sh-label">{t("A few of our collections")}</p>
-                    <ol>
-                      {g.swatches.map((s, k) => (
-                        <li key={s.name}>
-                          <span className="sh-mt-collection-num">{String(k + 1).padStart(2, "0")}</span>
-                          <span className="sh-mt-collection-name">{t(s.name)}</span>
-                          {s.note && <span className="sh-mt-collection-note">{t(s.note)}</span>}
-                        </li>
-                      ))}
-                    </ol>
-                    {g.footnote && <p className="sh-mt-foot">{t(g.footnote)}</p>}
-                  </div>
               </div>
 
               {showSwatches && (
