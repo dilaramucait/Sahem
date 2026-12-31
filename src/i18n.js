@@ -16,7 +16,7 @@ export const LANGS = [
   ["tr", "TR", "Türkçe"],
 ];
 const DEFAULT_LANG = "en";
-const STORAGE_KEY = "en";
+const STORAGE_KEY = "sh-lang";
 
 const WEEKS = { mk: "недели", sq: "javë", tr: "hafta" };
 
