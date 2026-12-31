@@ -37,7 +37,7 @@ jobs:
         run: npm run build
         env:
           CI: false
-          PUBLIC_URL: /Sahem
+          PUBLIC_URL: /
 
       - name: Upload build
         uses: actions/upload-pages-artifact@v4
