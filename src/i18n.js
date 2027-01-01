@@ -136,8 +136,8 @@ const DICT = {
     "Every piece is built in Gostivar by our team of more than 30 people, from the wooden frame to the upholstery. No middlemen.":
       "Секое парче се изработува во Гостивар од нашиот тим од повеќе од 30 луѓе, од дрвената рамка до тапацирањето. Без посредници.",
     "Your fabric, your finish": "Ваша ткаенина, ваша обработка",
-    "Choose from our six wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
-      "Изберете од нашите шест обработки на дрво и целата палета ткаенини и кожа на Mebelstof, усогласени за целиот проект.",
+    "Choose from our five wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
+      "Изберете од нашите пет обработки на дрво и целата палета ткаенини и кожа на Mebelstof, усогласени за целиот проект.",
     "Each piece is made when you order it. The lead time is listed on every product, usually 4 to 10 weeks.":
       "Секое парче се изработува кога ќе го нарачате. Рокот на изработка е наведен кај секој производ, обично од 4 до 10 недели.",
     "From paint to furniture":
@@ -251,6 +251,44 @@ const DICT = {
     // Refined layout
     "Contract furniture · Gorna Banjica, Gostivar": "Мебел за угостителство · Горна Бањица, Гостивар",
     "Selected pieces": "Избрани парчиња",
+    // Privacy
+    "This website does not collect or store your email address, phone number or WhatsApp.": "Оваа веб-страница не ја собира и не ја чува вашата е-пошта, телефонски број или WhatsApp.",
+    "This website does not collect, store or track your email address, phone number or WhatsApp. The contact form only opens your own email or WhatsApp app with your message, and it goes straight from there to us. We use it only to reply to you.": "Оваа веб-страница не ја собира, не ја чува и не ја следи вашата е-пошта, телефонски број или WhatsApp. Формуларот за контакт само ја отвора вашата апликација за е-пошта или WhatsApp со вашата порака, која оттаму стигнува директно до нас. Ја користиме само за да ви одговориме.",
+    "Privacy Policy": "Политика за приватност",
+    "Cookie settings": "Поставки за колачиња",
+    "Privacy notice": "Известување за приватност",
+    "We use cookies and similar technologies to remember your preferences, such as your language. With your consent, we also use analytics cookies to understand how visitors use our site, so we can improve it. Choose “Accept” to allow them, or “Decline” to use only the necessary ones. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Користиме колачиња и слични технологии за да ги паметиме вашите поставки, како што е јазикот. Со ваша согласност користиме и аналитички колачиња за да разбереме како посетителите ја користат страницата, за да ја подобриме. Изберете „Прифати“ за да ги дозволите или „Одбиј“ за да се користат само неопходните. Изборот можете да го промените во секое време во „Поставки за колачиња“ на дното од страницата.",
+    "Read our Privacy Policy": "Прочитајте ја нашата Политика за приватност",
+    "Accept": "Прифати",
+    "Decline": "Одбиј",
+    "Necessary": "Неопходни",
+    "Remembers your language and your cookie choice. The site can't work properly without these.": "Ги паметат вашиот јазик и вашиот избор за колачиња. Без нив страницата не може да работи правилно.",
+    "Always on": "Секогаш вклучени",
+    "Analytics": "Аналитика",
+    "Helps us see how many people visit and which pages they view (Google Analytics).": "Ни помага да видиме колку луѓе ја посетуваат страницата и кои страници ги гледаат (Google Analytics).",
+    "Accept all": "Прифати ги сите",
+    "Save choices": "Зачувај избор",
+    "We only use what the site needs to work, such as remembering your language and your cookie choice. Analytics cookies (Google Analytics) are used only if you accept them in the privacy notice. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Користиме само она што е потребно за страницата да работи, како паметење на јазикот и вашиот избор за колачиња. Аналитички колачиња (Google Analytics) се користат само ако ги прифатите во известувањето за приватност. Изборот можете да го промените во секое време во „Поставки за колачиња“ на дното од страницата.",
+    "Cookies": "Колачиња",
+    "We don't use tracking or advertising cookies. We only remember your language choice, in your own browser.": "Не користиме колачиња за следење или рекламирање. Го паметиме само изборот на јазик, во вашиот прелистувач.",
+    "OK": "Во ред",
+    "Read more": "Прочитај повеќе",
+    "Privacy": "Приватност",
+    "No tracking cookies": "Без колачиња за следење",
+    "Your privacy": "Вашата приватност",
+    "No tracking": "Без следење",
+    "This website does not use cookies for tracking or advertising, and it does not use analytics.": "Оваа веб-страница не користи колачиња за следење или рекламирање и не користи аналитика.",
+    "Your language choice": "Изборот на јазик",
+    "When you pick a language, it is saved only in your own browser, so the site remembers it next time. It is never sent to us.": "Кога ќе изберете јазик, тој се зачувува само во вашиот прелистувач, за страницата да го памети следниот пат. Никогаш не ни се испраќа.",
+    "Hosting": "Хостирање",
+    "The site is hosted on GitHub Pages. Like any web host, GitHub may keep standard technical logs, such as IP addresses, for security.": "Страницата е хостирана на GitHub Pages. Како и секој хостинг, GitHub може да чува стандардни технички записи, како IP-адреси, заради безбедност.",
+    "Messages": "Пораки",
+    "If you write to us by email or WhatsApp, we use your message only to reply to you.": "Ако ни пишете по е-пошта или WhatsApp, вашата порака ја користиме само за да ви одговориме.",
+    "Social media": "Социјални мрежи",
+    "Links to Instagram and Facebook open those sites, where their own privacy policies apply.": "Линковите кон Instagram и Facebook ги отвораат тие страници, каде што важат нивните правила за приватност.",
+    "Questions": "Прашања",
+    "Back to the home page": "Назад на почетната страница",
+    "Contact us to see the full fabric catalogue →": "Контактирајте нè за да го видите целиот каталог со ткаенини →",
     "One workshop, one team, one roof: from the first cut of wood to the last stitch.": "Една работилница, еден тим, еден покрив: од првиот рез на дрвото до последниот бод.",
     "Finished by hand in our workshop in Gorna Banjica": "Рачно завршено во нашата работилница во Горна Бањица",
     "Visit the showroom": "Посетете го салонот",
@@ -440,8 +478,8 @@ const DICT = {
     "Every piece is built in Gostivar by our team of more than 30 people, from the wooden frame to the upholstery. No middlemen.":
       "Çdo produkt punohet në Gostivar nga ekipi ynë prej më shumë se 30 vetash, nga korniza prej druri deri te tapiceria. Pa ndërmjetës.",
     "Your fabric, your finish": "Pëlhura juaj, përfundimi juaj",
-    "Choose from our six wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
-      "Zgjidhni nga gjashtë përfundimet tona të drurit dhe gama e plotë e pëlhurave dhe lëkurave Mebelstof, të përputhura në të gjithë projektin.",
+    "Choose from our five wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
+      "Zgjidhni nga pesë përfundimet tona të drurit dhe gama e plotë e pëlhurave dhe lëkurave Mebelstof, të përputhura në të gjithë projektin.",
     "Each piece is made when you order it. The lead time is listed on every product, usually 4 to 10 weeks.":
       "Çdo produkt punohet kur e porositni. Afati i prodhimit tregohet te çdo produkt, zakonisht nga 4 deri në 10 javë.",
     "From paint to furniture":
@@ -551,6 +589,44 @@ const DICT = {
     // Refined layout
     "Contract furniture · Gorna Banjica, Gostivar": "Mobilie për hoteleri · Gorna Banjica, Gostivar",
     "Selected pieces": "Pjesë të përzgjedhura",
+    // Privacy
+    "This website does not collect or store your email address, phone number or WhatsApp.": "Kjo faqe interneti nuk mbledh dhe nuk ruan adresën tuaj të email-it, numrin e telefonit apo WhatsApp-in.",
+    "This website does not collect, store or track your email address, phone number or WhatsApp. The contact form only opens your own email or WhatsApp app with your message, and it goes straight from there to us. We use it only to reply to you.": "Kjo faqe interneti nuk mbledh, nuk ruan dhe nuk gjurmon adresën tuaj të email-it, numrin e telefonit apo WhatsApp-in. Formulari i kontaktit vetëm hap aplikacionin tuaj të email-it ose WhatsApp me mesazhin tuaj, i cili prej andej na vjen drejtpërdrejt neve. E përdorim vetëm për t'ju përgjigjur.",
+    "Privacy Policy": "Politika e privatësisë",
+    "Cookie settings": "Cilësimet e cookies",
+    "Privacy notice": "Njoftim për privatësinë",
+    "We use cookies and similar technologies to remember your preferences, such as your language. With your consent, we also use analytics cookies to understand how visitors use our site, so we can improve it. Choose “Accept” to allow them, or “Decline” to use only the necessary ones. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Përdorim cookies dhe teknologji të ngjashme për të mbajtur mend preferencat tuaja, si gjuha. Me pëlqimin tuaj, përdorim edhe cookies analitike për të kuptuar si e përdorin vizitorët faqen tonë, që ta përmirësojmë. Zgjidhni „Prano“ për t'i lejuar ose „Refuzo“ për të përdorur vetëm ato të domosdoshmet. Zgjedhjen mund ta ndryshoni në çdo kohë te „Cilësimet e cookies“ në fund të faqes.",
+    "Read our Privacy Policy": "Lexoni Politikën tonë të privatësisë",
+    "Accept": "Prano",
+    "Decline": "Refuzo",
+    "Necessary": "Të domosdoshme",
+    "Remembers your language and your cookie choice. The site can't work properly without these.": "Mbajnë mend gjuhën tuaj dhe zgjedhjen tuaj për cookies. Pa to faqja nuk funksionon si duhet.",
+    "Always on": "Gjithmonë aktive",
+    "Analytics": "Analitika",
+    "Helps us see how many people visit and which pages they view (Google Analytics).": "Na ndihmon të shohim sa njerëz e vizitojnë faqen dhe cilat faqe shikojnë (Google Analytics).",
+    "Accept all": "Prano të gjitha",
+    "Save choices": "Ruaj zgjedhjet",
+    "We only use what the site needs to work, such as remembering your language and your cookie choice. Analytics cookies (Google Analytics) are used only if you accept them in the privacy notice. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Përdorim vetëm atë që i duhet faqes për të funksionuar, si mbajtja mend e gjuhës dhe e zgjedhjes suaj për cookies. Cookies analitike (Google Analytics) përdoren vetëm nëse i pranoni në njoftimin për privatësinë. Zgjedhjen mund ta ndryshoni në çdo kohë te „Cilësimet e cookies“ në fund të faqes.",
+    "Cookies": "Cookies",
+    "We don't use tracking or advertising cookies. We only remember your language choice, in your own browser.": "Nuk përdorim cookies për gjurmim ose reklama. Mbajmë mend vetëm zgjedhjen tuaj të gjuhës, në shfletuesin tuaj.",
+    "OK": "Në rregull",
+    "Read more": "Lexo më shumë",
+    "Privacy": "Privatësia",
+    "No tracking cookies": "Pa cookies gjurmimi",
+    "Your privacy": "Privatësia juaj",
+    "No tracking": "Pa gjurmim",
+    "This website does not use cookies for tracking or advertising, and it does not use analytics.": "Kjo faqe interneti nuk përdor cookies për gjurmim ose reklama dhe nuk përdor analitikë.",
+    "Your language choice": "Zgjedhja e gjuhës",
+    "When you pick a language, it is saved only in your own browser, so the site remembers it next time. It is never sent to us.": "Kur zgjidhni një gjuhë, ajo ruhet vetëm në shfletuesin tuaj, që faqja ta mbajë mend herën tjetër. Nuk na dërgohet kurrë neve.",
+    "Hosting": "Hostimi",
+    "The site is hosted on GitHub Pages. Like any web host, GitHub may keep standard technical logs, such as IP addresses, for security.": "Faqja hostohet në GitHub Pages. Si çdo shërbim hostimi, GitHub mund të ruajë regjistra teknikë standardë, si adresat IP, për siguri.",
+    "Messages": "Mesazhet",
+    "If you write to us by email or WhatsApp, we use your message only to reply to you.": "Nëse na shkruani me email ose WhatsApp, mesazhin tuaj e përdorim vetëm për t'ju përgjigjur.",
+    "Social media": "Rrjetet sociale",
+    "Links to Instagram and Facebook open those sites, where their own privacy policies apply.": "Lidhjet për Instagram dhe Facebook hapin ato faqe, ku vlejnë rregullat e tyre të privatësisë.",
+    "Questions": "Pyetje",
+    "Back to the home page": "Kthehu në faqen kryesore",
+    "Contact us to see the full fabric catalogue →": "Na kontaktoni për të parë katalogun e plotë të pëlhurave →",
     "One workshop, one team, one roof: from the first cut of wood to the last stitch.": "Një punëtori, një ekip, një çati: nga prerja e parë e drurit deri te qepja e fundit.",
     "Finished by hand in our workshop in Gorna Banjica": "Përfunduar me dorë në punëtorinë tonë në Gorna Banjica",
     "Visit the showroom": "Vizitoni sallonin",
@@ -739,8 +815,8 @@ const DICT = {
     "Every piece is built in Gostivar by our team of more than 30 people, from the wooden frame to the upholstery. No middlemen.":
       "Her ürün, ahşap iskeletten döşemeye kadar 30'dan fazla kişilik ekibimiz tarafından Gostivar'da üretilir. Aracı yok.",
     "Your fabric, your finish": "Sizin kumaşınız, sizin yüzeyiniz",
-    "Choose from our six wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
-      "Altı ahşap yüzey seçeneğimiz ve Mebelstof'un tüm kumaş ve deri yelpazesi arasından seçin; tüm projede uyumlu şekilde.",
+    "Choose from our five wood finishes and the full Mebelstof fabric and leather range, matched across a whole project.":
+      "Beş ahşap yüzey seçeneğimiz ve Mebelstof'un tüm kumaş ve deri yelpazesi arasından seçin; tüm projede uyumlu şekilde.",
     "Each piece is made when you order it. The lead time is listed on every product, usually 4 to 10 weeks.":
       "Her ürün siparişinizle birlikte üretilir. Üretim süresi her ürün sayfasında yazar; genellikle 4 ila 10 hafta.",
     "From paint to furniture":
@@ -850,6 +926,44 @@ const DICT = {
     // Refined layout
     "Contract furniture · Gorna Banjica, Gostivar": "Proje mobilyası · Gorna Banjica, Gostivar",
     "Selected pieces": "Seçilmiş parçalar",
+    // Privacy
+    "This website does not collect or store your email address, phone number or WhatsApp.": "Bu web sitesi e-posta adresinizi, telefon numaranızı veya WhatsApp bilgilerinizi toplamaz ve saklamaz.",
+    "This website does not collect, store or track your email address, phone number or WhatsApp. The contact form only opens your own email or WhatsApp app with your message, and it goes straight from there to us. We use it only to reply to you.": "Bu web sitesi e-posta adresinizi, telefon numaranızı veya WhatsApp bilgilerinizi toplamaz, saklamaz ve izlemez. İletişim formu yalnızca mesajınızla birlikte kendi e-posta veya WhatsApp uygulamanızı açar; mesaj oradan doğrudan bize ulaşır. Onu yalnızca size yanıt vermek için kullanırız.",
+    "Privacy Policy": "Gizlilik Politikası",
+    "Cookie settings": "Çerez ayarları",
+    "Privacy notice": "Gizlilik bildirimi",
+    "We use cookies and similar technologies to remember your preferences, such as your language. With your consent, we also use analytics cookies to understand how visitors use our site, so we can improve it. Choose “Accept” to allow them, or “Decline” to use only the necessary ones. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Dil gibi tercihlerinizi hatırlamak için çerezler ve benzer teknolojiler kullanıyoruz. Onayınızla, ziyaretçilerin sitemizi nasıl kullandığını anlamak ve siteyi geliştirmek için analiz çerezleri de kullanıyoruz. İzin vermek için “Kabul et”i, yalnızca gerekli olanları kullanmak için “Reddet”i seçin. Seçiminizi istediğiniz zaman sitenin altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz.",
+    "Read our Privacy Policy": "Gizlilik Politikamızı okuyun",
+    "Accept": "Kabul et",
+    "Decline": "Reddet",
+    "Necessary": "Gerekli",
+    "Remembers your language and your cookie choice. The site can't work properly without these.": "Dilinizi ve çerez seçiminizi hatırlar. Site bunlar olmadan düzgün çalışamaz.",
+    "Always on": "Her zaman açık",
+    "Analytics": "Analiz",
+    "Helps us see how many people visit and which pages they view (Google Analytics).": "Siteyi kaç kişinin ziyaret ettiğini ve hangi sayfaları görüntülediğini görmemize yardımcı olur (Google Analytics).",
+    "Accept all": "Tümünü kabul et",
+    "Save choices": "Seçimleri kaydet",
+    "We only use what the site needs to work, such as remembering your language and your cookie choice. Analytics cookies (Google Analytics) are used only if you accept them in the privacy notice. You can change your choice at any time under “Cookie settings” at the bottom of the site.": "Yalnızca sitenin çalışması için gerekenleri, örneğin dilinizi ve çerez seçiminizi hatırlamayı kullanıyoruz. Analiz çerezleri (Google Analytics) yalnızca gizlilik bildiriminde kabul ederseniz kullanılır. Seçiminizi istediğiniz zaman sitenin altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz.",
+    "Cookies": "Çerezler",
+    "We don't use tracking or advertising cookies. We only remember your language choice, in your own browser.": "İzleme veya reklam çerezi kullanmıyoruz. Yalnızca dil tercihinizi, kendi tarayıcınızda hatırlıyoruz.",
+    "OK": "Tamam",
+    "Read more": "Devamını oku",
+    "Privacy": "Gizlilik",
+    "No tracking cookies": "İzleme çerezi yok",
+    "Your privacy": "Gizliliğiniz",
+    "No tracking": "İzleme yok",
+    "This website does not use cookies for tracking or advertising, and it does not use analytics.": "Bu web sitesi izleme veya reklam amaçlı çerez kullanmaz ve analiz aracı kullanmaz.",
+    "Your language choice": "Dil tercihiniz",
+    "When you pick a language, it is saved only in your own browser, so the site remembers it next time. It is never sent to us.": "Bir dil seçtiğinizde, site bir dahaki sefere hatırlasın diye yalnızca kendi tarayıcınızda saklanır. Bize asla gönderilmez.",
+    "Hosting": "Barındırma",
+    "The site is hosted on GitHub Pages. Like any web host, GitHub may keep standard technical logs, such as IP addresses, for security.": "Site GitHub Pages üzerinde barındırılır. Her barındırma hizmeti gibi GitHub da güvenlik için IP adresleri gibi standart teknik kayıtlar tutabilir.",
+    "Messages": "Mesajlar",
+    "If you write to us by email or WhatsApp, we use your message only to reply to you.": "Bize e-posta veya WhatsApp ile yazarsanız, mesajınızı yalnızca size yanıt vermek için kullanırız.",
+    "Social media": "Sosyal medya",
+    "Links to Instagram and Facebook open those sites, where their own privacy policies apply.": "Instagram ve Facebook bağlantıları bu siteleri açar; orada kendi gizlilik politikaları geçerlidir.",
+    "Questions": "Sorular",
+    "Back to the home page": "Ana sayfaya dön",
+    "Contact us to see the full fabric catalogue →": "Tüm kumaş kataloğunu görmek için bize ulaşın →",
     "One workshop, one team, one roof: from the first cut of wood to the last stitch.": "Tek atölye, tek ekip, tek çatı: ahşabın ilk kesiminden son dikişe kadar.",
     "Finished by hand in our workshop in Gorna Banjica": "Gorna Banjica'daki atölyemizde elde bitirildi",
     "Visit the showroom": "Showroom'umuzu ziyaret edin",
@@ -933,17 +1047,14 @@ const DICT = {
   },
 };
 
-/* Picks the visitor's language: their saved choice, else their browser language, else Macedonian. */
+/* Picks the visitor's language: their saved choice from the menu, else English. */
 export function detectLang() {
+  // Everyone starts in English. If a visitor picked another language from the menu,
+  // the site remembers that choice on their device.
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (saved && LANGS.some(([code]) => code === saved)) return saved;
   } catch { /* storage unavailable */ }
-  const list = (typeof navigator !== "undefined" && (navigator.languages || [navigator.language])) || [];
-  for (const l of list) {
-    const code = String(l || "").slice(0, 2).toLowerCase();
-    if (LANGS.some(([c]) => c === code)) return code;
-  }
   return DEFAULT_LANG;
 }
 
