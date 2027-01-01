@@ -1061,7 +1061,7 @@ function SiteFooter({ onNavigate }) {
       <div className="sh-footer-main">
         <div className="sh-footer-col sh-footer-about">
           <button className="sh-footer-brand" onClick={() => onNavigate("home")}>Sahem Hromos</button>
-          <p className="sh-footer-text">{t("Furniture made to order in our factory in Gostivar, since our founder's first workshop in a garage.")}</p>
+          <p className="sh-footer-text">{t("Furniture made to order in our factory in Gostivar.")}</p>
           <div className="sh-footer-social">
             {INSTAGRAM_URL && <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><IconInstagram /></a>}
             {FACEBOOK_URL && <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><IconFacebook /></a>}
